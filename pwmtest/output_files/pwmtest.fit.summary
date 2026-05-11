@@ -1,0 +1,16 @@
+Fitter Status : Successful - Mon May 11 13:42:31 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 Patches 0.02std SC Lite Edition
+Revision Name : pwmtest
+Top-level Entity Name : pwmtest
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 4,430 / 22,320 ( 20 % )
+    Total combinational functions : 4,422 / 22,320 ( 20 % )
+    Dedicated logic registers : 349 / 22,320 ( 2 % )
+Total registers : 349
+Total pins : 6 / 154 ( 4 % )
+Total virtual pins : 0
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 4 / 132 ( 3 % )
+Total PLLs : 0 / 4 ( 0 % )

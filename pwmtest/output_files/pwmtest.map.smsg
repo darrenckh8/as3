@@ -1,0 +1,1 @@
+Info (10281): Verilog HDL Declaration information at pwmtest.v(5): object "tx" differs only in case from object "TX" in the same scope File: C:/pwmtest/pwmtest.v Line: 5

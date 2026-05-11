@@ -1,0 +1,28 @@
+module pwm_fade (
+    input wire clk,       // 50 MHz clock input from DE0-Nano
+    output wire pwm_out   // PWM output signal (to MOSFET gate)
+);
+
+    reg [7:0] duty = 0;         // 8-bit duty cycle (0–255 controls brightness)
+    reg [31:0] slow_counter = 0; // Large counter to slow down brightness changes
+
+    // Instantiate the PWM generator module
+    pwm pwm_inst (
+        .clk(clk),        // connect clock
+        .duty(duty),      // pass current duty cycle (brightness level)
+        .pwm_out(pwm_out) // output PWM signal
+    );
+
+    // This block runs on every rising edge of the clock (50 million times/sec)
+    always @(posedge clk) begin
+        slow_counter <= slow_counter + 1;  // increment slow counter every clock cycle
+
+        // When slow_counter reaches this value, trigger a brightness update
+        // 50,000,000 clock cycles ≈ 1 second at 50 MHz
+        if (slow_counter == 25_000_000) begin
+            slow_counter <= 0;     // reset counter for next interval
+            duty <= duty + 1;      // increase brightness (PWM duty cycle)
+        end
+    end
+
+endmodule

@@ -1,0 +1,17 @@
+
+State Machine - |pwmtest|cmd_state
+Name cmd_state.CMD_DUTY cmd_state.CMD_DUTY_WAIT cmd_state.CMD_FREQ cmd_state.CMD_AFTER_PWM cmd_state.CMD_W cmd_state.CMD_P cmd_state.CMD_IDLE 
+cmd_state.CMD_IDLE 0 0 0 0 0 0 0 
+cmd_state.CMD_P 0 0 0 0 0 1 1 
+cmd_state.CMD_W 0 0 0 0 1 0 1 
+cmd_state.CMD_AFTER_PWM 0 0 0 1 0 0 1 
+cmd_state.CMD_FREQ 0 0 1 0 0 0 1 
+cmd_state.CMD_DUTY_WAIT 0 1 0 0 0 0 1 
+cmd_state.CMD_DUTY 1 0 0 0 0 0 1 
+
+State Machine - |pwmtest|uart_rx:UART_RX|state
+Name state.RX_STOP state.RX_DATA state.RX_START state.RX_IDLE 
+state.RX_IDLE 0 0 0 0 
+state.RX_START 0 0 1 1 
+state.RX_DATA 0 1 0 1 
+state.RX_STOP 1 0 0 1 
